@@ -33,11 +33,11 @@ ENDIF()
 
 run docker and build:
 
-'''
+```
 docker container run -it --rm -v $(pwd):/workdir toddflanders/esp-idf-tdd:latest bash
 mkdir build
 cd build
 cmake ..
 make
-'''
+```
 
